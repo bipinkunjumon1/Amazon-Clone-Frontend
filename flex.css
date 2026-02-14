@@ -1,0 +1,42 @@
+div{
+    display: inline-block;
+}
+body{
+    text-align: center;
+}
+#box1{
+    height: 100px;
+    width: 100px;
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+}
+#box2{
+    height: 100px;
+    width: 100px;
+    border-width: 2px;
+    border-color: rgb(253, 0, 0);
+    border-style: solid;
+}
+#box3{
+    height: 100px;
+    width: 100px;
+    border-width: 2px;
+    border-color: rgb(0, 255, 68);
+    border-style: solid;
+}
+#box4{
+    height: 100px;
+    width: 100px;
+    border-width: 2px;
+    border-color: rgb(208, 0, 255);
+    border-style: solid;
+}
+#container{
+    height: 200px;
+    width: 800px;
+    border-style: solid;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}

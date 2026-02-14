@@ -1,0 +1,488 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border :border-box;
+    
+}
+.navbar{
+    height: 60px;
+    color:white;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navlogo{
+    height: 50px;
+    width:100px;
+}
+.logo{
+    background-image: url(logo23.png);
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+    
+}
+.border{
+    border:2px solid transparent
+}
+.border:hover{
+    border:1.5px solid white;
+}
+.adr-first{
+    font-size: .85rem;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.adr-second{
+    font-size: 1rem;
+    
+}
+.add-location{
+    display: flex;
+    align-items: center;
+}
+.nav-search{
+    display: flex;
+    background-color: #febd68;
+    border-radius: 3px;
+    width: 620px;
+    height: 40px;
+    margin-left: 4px;
+    
+}
+.nav-search :hover{
+    border: 2px solid rgb(0, 0, 0);
+}
+.search-select{
+    width: 50px;
+    border-radius: 3px;
+    text-align: center;
+    border:none
+}
+.search-input{
+    width: 500px;
+    font-size: 1rem;
+}
+.search-icon{
+    width:45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    color: black;
+
+}
+.nav-second{
+    font-size: .9rem;
+    font-weight: 700;
+}
+span{
+    font-size: .7rem;
+}
+.nav-returns{
+    font-size: .9rem;
+    font-weight: 700;
+}
+.nav-cart i{
+    font-size: 30px;
+}
+.nav-cart{
+    font-weight: 700;
+}
+.panel-opts{
+    display: flex;
+    
+    width: 70%;
+}
+.panel-opts p{
+    margin-left: 15px;
+}
+.panel{
+    height: 40px;
+    background-color:#222f3d ;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-last{
+    font-size:.9rem;
+    font-weight: 700px;
+}
+.hero{
+    background-image: url(hero.jpg);
+    background-size: cover;
+    height: 400px;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.message{
+    background-color: white;
+    text-align: center;
+    margin-top: 250px;
+    height: 40px;
+    font-size: .85rem;
+    width: 90%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+   
+
+}
+.mainbox{
+    height: 100%;
+    width: 100%;
+    background-color:white;
+    border-width: 2px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(191, 23, 23);
+   
+
+}
+.box{
+    height: 420px;
+    border: 2px solid rgb(255, 255, 255);
+    background-color:  white;
+    width: 23%;
+}
+.box1{
+    height: 420px;
+    width: 334px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 30px;
+    display: inline-block;
+} 
+
+.gaming{
+    height: 27;
+    width: 294;
+    margin-top: px;
+    margin-left: 15px;
+    font-weight: 700;
+    font-size: 21px;
+}
+.headset{
+    height: 115px;
+    width: 164px;
+    background-image: url(headset.jpg);
+    margin-top: 10px;
+}
+.head{
+    height: 18px;
+    width: 49px;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.keyboard{
+    height: 115px;
+    width: 185px;
+    background-image: url(keyboard.jpg);
+    margin-top: 10px;
+    
+}
+.gamingbox{
+    height: 141px;
+    width: 350px;
+    
+    display: flex;
+}
+.text{
+    display: flex;
+}
+.key{
+    height: 18px;
+    width: 49px;
+    margin-left: 120px;
+    font-size: 14px;
+}
+.gamingbox2{
+    height: 151px;
+    width: 294px;
+    display: flex;
+}
+.mouse{
+    height: 115px;
+    width: 166px;
+    background-image: url(mouse.jpg);
+    margin-top: 10px;
+}
+.chair{
+    height: 115px;
+    width: 166px;
+    background-image: url(chair.jpg);
+    margin-top: 10px;
+}
+.mou{
+    height: 18px;
+    width: 49px;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.char{
+    height: 18px;
+    width: 49px;
+    margin-left: 120px;
+    font-size: 14px;
+}
+.text2{
+    display: flex;
+}
+.shop{
+    color: rgb(255, 94, 1);
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.pc{
+    
+        height: 27;
+        width: 294;
+        margin-top: px;
+        margin-left: 15px;
+        font-weight: 700;
+        font-size: 21px;
+    
+}
+.cpu{
+    height: 334px;
+    width: 310px;
+    background-image: url(cpu.jpg);
+    margin-top: 9px;
+}
+.pcpic{
+    height: 303px;
+    width: 378px;
+    margin-left: 19px;
+    
+}
+.shop1{
+    color: rgb(255, 94, 1);
+    margin-top: 2px;
+    margin-left: 10px;
+}
+
+.deals{
+    
+    height: 27;
+    width: 294;
+    margin-top: px;
+    margin-left: 15px;
+    font-weight: 700;
+    font-size: 21px;
+
+}
+.dealsss{
+height: 334px;
+width: 310px;
+background-image: url(delight.jpg);
+margin-top: 9px;
+}
+.dealspic{
+height: 303px;
+width: 378px;
+margin-left: 19px;
+
+}
+.shop1{
+color: rgb(255, 94, 1);
+margin-top: 2px;
+margin-left: 10px;
+}
+.game{
+    
+    height: 27;
+    width: 294;
+    margin-top: px;
+    margin-left: 15px;
+    font-weight: 700;
+    font-size: 21px;
+
+}
+.games{
+height: 334px;
+width: 310px;
+background-image: url(game.jpg);
+margin-top: 9px;
+}
+.gamepic{
+height: 303px;
+width: 378px;
+margin-left: 19px;
+
+}
+.shop1{
+color: rgb(255, 94, 1);
+margin-top: 2px;
+margin-left: 10px;
+}
+
+footer{
+    margin-top: 20px;
+}
+
+
+
+.foot-panel1{
+    background-color: #37475a;
+    color:white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: .85rem;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    height: 300px;
+    justify-content: center;
+    justify-content: space-evenly;
+  
+
+}
+ul a{
+    display: block;
+    font-size: .85rem;
+    margin-top: 10px;
+}
+ul{
+    margin-top: 20px;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color: white;
+    border-top: .5px solid white;
+}
+
+.corner{
+    
+    height: 27;
+    width: 294;
+    margin-top: px;
+    margin-left: 15px;
+    font-weight: 700;
+    font-size: 21px;
+
+}
+.corners{
+height: 334px;
+width: 310px;
+background-image: url(corner.jpg);
+margin-top: 9px;
+}
+.cornerpic{
+height: 303px;
+width: 378px;
+margin-left: 19px;
+
+}
+.shop1{
+color: rgb(255, 94, 1);
+margin-top: 2px;
+margin-left: 10px;
+}
+
+
+
+.wireless{
+    height: 27;
+    width: 294;
+    margin-top: px;
+    margin-left: 15px;
+    font-weight: 700;
+    font-size: 21px;
+}
+.smart{
+    height: 115px;
+    width: 164px;
+    background-image: url(smartphone.jpg);
+    margin-top: 10px;
+    margin-right: 20px;
+}
+.head{
+    height: 18px;
+    width: 49px;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.watch{
+    height: 115px;
+    width: 170px;
+    background-image: url(watch.jpg);
+    margin-top: 10px;
+    margin-right: 10px;
+    
+}
+.gamingbox{
+    height: 141px;
+    width: 350px;
+    
+    display: flex;
+}
+.text{
+    display: flex;
+}
+.key{
+    height: 18px;
+    width: 49px;
+    margin-left: 120px;
+    font-size: 14px;
+}
+.gamingbox2{
+    height: 151px;
+    width: 294px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.headphone{
+    height: 115px;
+    width: 160px;
+    background-image: url(headphones.jpg);
+    margin-top: 10px;
+    
+}
+.tablet{
+    height: 115px;
+    width: 155px;
+    background-image: url(tablet.jpg);
+    margin-top: 10px;
+    
+    
+}
+.mou{
+    height: 18px;
+    width: 49px;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.char{
+    height: 18px;
+    width: 49px;
+    margin-left: 120px;
+    font-size: 14px;
+}
+.text2{
+    display: flex;
+}
+.shop{
+    color: rgb(255, 94, 1);
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.tab{
+    height: 115px;
+    width: 100px;
+    margin-left: 20px;
+}
+.aw{
+    color: aliceblue;
+    text-decoration: none;
+}

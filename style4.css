@@ -1,0 +1,44 @@
+#navbar{
+    background-color: black;
+    height: 60px;
+    border-width: 5px;
+    border-color: azure;
+}
+body{
+    background-color: aquamarine;
+}
+#logo{
+    color:orange;
+}
+a{
+    color: antiquewhite;
+    margin-right: 200px;
+    padding-top: 200px;
+    text-decoration: none;
+}
+button{
+    background-color: orange;
+}
+#aa{
+    height: 15px;
+    
+}
+.bb{
+    height: 100px;
+    width: 100px;
+    border: 10px;
+    border-style: solid;
+    border-color: black;
+    background-color: bisque;
+   display: inline-block;
+   margin-top: 10px;
+   border-radius: 20px;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+}
+#ccc{
+    height:900px;
+}

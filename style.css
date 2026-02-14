@@ -1,0 +1,36 @@
+
+
+.aa{
+   border-width: 5px;
+   border-style: solid;
+  height: 500px;
+  width:80px;
+  padding: 10px;
+  
+   
+}
+.bb{
+    height:40px;
+    width:40px;
+    border-radius: 50%;
+    background-color:red;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+.cc{
+    height:40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: yellow;
+    margin-left:20px;
+    margin-top: 50px;
+}
+.dd{
+    height:40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: green;
+    margin-left:20px;
+    margin-top: 50px;
+}
+

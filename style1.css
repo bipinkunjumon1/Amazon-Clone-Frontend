@@ -1,0 +1,25 @@
+#navbar{
+    background-color: black;
+    height: 60px;
+    border-width: 5px;
+    border-color: azure;
+}
+body{
+    background-color: aquamarine;
+}
+#logo{
+    color:orange;
+}
+a{
+    color: antiquewhite;
+    margin-right: 200px;
+    padding-top: 200px;
+    text-decoration: none;
+}
+button{
+    background-color: orange;
+}
+#aa{
+    height: 15px;
+    
+}
